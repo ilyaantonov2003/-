@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-brand: #e8872a;
+  --color-brand-light: #f5a623;
+  --color-paper: #f3f4f7;
+  --color-tone-yellow: #f2efc7;
+  --color-tone-red: #f6e8e3;
+  --color-tone-violet: #e8e5f6;
+  --color-tone-blue: #dff0f6;
+  --color-tone-green: #e6f1d0;
+  --color-tone-olive: #e9efc9;
+  --color-high-bg: #f8eceb;
+  --color-high-text: #8a4742;
+  --color-medium-bg: #f4efd9;
+  --color-medium-text: #7d6c2f;
+  --color-stable-bg: #e5f0e9;
+  --color-stable-text: #3d6655;
+  --color-score: #626ba4;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  body {
+    background: #fff !important;
+    padding: 0 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .report-page {
+    border: 0 !important;
+    margin: 0 !important;
+    width: 210mm !important;
+    min-height: 297mm !important;
+    box-shadow: none !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
